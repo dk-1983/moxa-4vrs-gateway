@@ -70,6 +70,24 @@ int raw_serial_listener_open(raw_serial_listener_t *l,const char *address,unsign
 static void acquire(raw_serial_listener_t *l)
 { l->owned=1;l->eof=0;l->activity_at=l->tx_progress_at=l->rx_progress_at=l->now; }
 
+/* RAW has one owner. Probe a silent TCP peer without injecting UART bytes
+ * or expiring a healthy idle connection. Older kernels may only support
+ * the system defaults, so enable probes before tuning their timing. */
+static void configure_tcp_owner(int fd)
+{
+    int yes=1;
+    (void)setsockopt(fd,IPPROTO_TCP,TCP_NODELAY,&yes,sizeof(yes));
+    if(setsockopt(fd,SOL_SOCKET,SO_KEEPALIVE,&yes,sizeof(yes))<0)return;
+#if defined(TCP_KEEPIDLE) && defined(TCP_KEEPINTVL) && defined(TCP_KEEPCNT)
+    {
+        int idle=60,interval=15,probes=4;
+        (void)setsockopt(fd,IPPROTO_TCP,TCP_KEEPIDLE,&idle,sizeof(idle));
+        (void)setsockopt(fd,IPPROTO_TCP,TCP_KEEPINTVL,&interval,sizeof(interval));
+        (void)setsockopt(fd,IPPROTO_TCP,TCP_KEEPCNT,&probes,sizeof(probes));
+    }
+#endif
+}
+
 static void network_receive(raw_serial_listener_t *l)
 {
     unsigned int i; ssize_t n;
@@ -94,7 +112,7 @@ static void network_receive(raw_serial_listener_t *l)
         for(i=0;i<RAW_NETWORK_BUDGET;++i) {
             int fd=accept(l->fd,0,0);if(fd<0)break;
             if(l->owned||l->guard||nonblock(fd)<0){close(fd);count(&l->stats.rejected_peers,1);continue;}
-            {int yes=1;setsockopt(fd,IPPROTO_TCP,TCP_NODELAY,&yes,sizeof(yes));}
+            configure_tcp_owner(fd);
             l->client_fd=fd;acquire(l);
         }
         if(!l->owned||l->eof||l->tx_length==RAW_BUFFER_SIZE)return;

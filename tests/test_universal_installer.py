@@ -3,7 +3,7 @@ from pathlib import Path
 import importlib.util,subprocess,sys,tempfile,tarfile,io,hashlib
 root,a24,a26=map(Path,sys.argv[1:]);spec=importlib.util.spec_from_file_location('universal',root/'tools/build-universal-installer.py')
 u=importlib.util.module_from_spec(spec);spec.loader.exec_module(u)
-version='v2026.02.03';launcher=root/'deploy/4vrs-install-universal'
+version='v2026.02.04';launcher=root/'deploy/4vrs-install-universal'
 function=launcher.read_text().split('select_platform() {',1)[1].split('\n}',1)[0]
 function='select_platform() {'+function+'\n}\nselect_platform "$1" "$2"\n'
 cases=[('armv5teb','2.4.18_mvl30-ixdp425','linux24'),('armv5teb','2.6.10_dev-ixdp42x-arm_xscale_be','linux26'),('armv5tel','2.4.18_mvl30-ixdp425',None),('x86_64','2.6.10_dev-ixdp42x-arm_xscale_be',None),('armv5teb','2.6.100_xscale_be',None),('armv5teb','2.4.18_other',None)]

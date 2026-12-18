@@ -39,8 +39,8 @@ def build(source, archive, worker, output):
                     if '/build/' in target.as_posix():continue
                     raise ValueError('missing documentation reference: '+str(target))
                 queue.append(target.relative_to(source).as_posix())
-    files['README.ru.md']='# Мастер CF v2026.02.03\n\n[Порядок подготовки и установки](docs/cf-wizard.ru.md).\n'.encode()
-    files['README.md']=b'# CF wizard v2026.02.03\n\n[Preparation and installation](docs/cf-wizard.md).\n'
+    files['README.ru.md']='# Мастер CF v2026.02.04\n\n[Порядок подготовки и установки](docs/cf-wizard.ru.md).\n'.encode()
+    files['README.md']=b'# CF wizard v2026.02.04\n\n[Preparation and installation](docs/cf-wizard.md).\n'
     sha=lambda b:hashlib.sha256(b).hexdigest()
     records=lambda data:{n:{'bytes':len(b),'sha256':sha(b)} for n,b in sorted(data.items())}
     files['manifest.json']=(json.dumps({'format':1,'generic_target':True,'contains_seed':False,'contains_fixture_worker':False,'files':records(files)},indent=2)+'\n').encode()

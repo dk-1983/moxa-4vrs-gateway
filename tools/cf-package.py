@@ -10,7 +10,7 @@ import struct
 import tarfile
 
 # The qualified Web candidate is immutable; update this pin only with a qualified delivery.
-ARCHIVE_SHA256 = '3e911f67b2f847b881121863357814a219e340afcabb01913241b48828983d22'
+ARCHIVE_SHA256 = '9743fce3be1692c1565d0565239903bdd5600346f93c3c311af5ef932180cdf3'
 PAYLOAD = {'4vrs-install', '4vrs-gateway', '4vrs-gateway.init',
            '4vrs-networking-wrapper', '4vrs-web', '4vrs-rng', '4vrs-kdf'}
 NAMES = PAYLOAD | {'manifest.json', 'SHA256SUMS', 'LICENSE.mbedtls', 'NOTICE'}
@@ -61,7 +61,7 @@ def check_script(data):
     data.decode("ascii")
 
 
-VERSION = 'v2026.02.03'
+VERSION = 'v2026.02.04'
 BUNDLE_NAMES = {'install.sh', 'README.txt', 'SHA256SUMS'} | {
     'platforms/' + platform + '/' + name
     for platform in ('linux24', 'linux26') for name in NAMES}

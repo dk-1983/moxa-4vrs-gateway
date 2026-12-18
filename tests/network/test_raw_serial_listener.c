@@ -181,8 +181,55 @@ static void udp_packet_boundaries(void)
     pump(&f,1);CHECK(recv(f.client,out,sizeof(out),MSG_DONTWAIT)==1&&out[0]==data[RAW_BUFFER_SIZE]);
     finish(&f);
 }
+static void tcp_idle_owner(void)
+{
+    fixture_t f;
+    int enabled=0;
+    socklen_t len=sizeof(enabled);
+    init(&f,0);pump(&f,2);
+    CHECK(getsockopt(f.raw.client_fd,SOL_SOCKET,SO_KEEPALIVE,&enabled,&len)==0);
+    CHECK(enabled==1);
+#if defined(TCP_KEEPIDLE) && defined(TCP_KEEPINTVL) && defined(TCP_KEEPCNT)
+    CHECK(getsockopt(f.raw.client_fd,IPPROTO_TCP,TCP_KEEPIDLE,&enabled,&len)==0 && enabled==60);
+    CHECK(getsockopt(f.raw.client_fd,IPPROTO_TCP,TCP_KEEPINTVL,&enabled,&len)==0 && enabled==15);
+    CHECK(getsockopt(f.raw.client_fd,IPPROTO_TCP,TCP_KEEPCNT,&enabled,&len)==0 && enabled==4);
+#endif
+    /* A live but quiet RAW client may wait indefinitely for unsolicited data. */
+    f.now+=7U*24U*3600000U;
+    pump(&f,2);
+    CHECK(f.raw.owned && !f.fake.total);
+    CHECK(send(f.client,"A",1,0)==1);
+    pump(&f,4);
+    CHECK(f.fake.total==1 && f.fake.written[0]=='A');
+    finish(&f);
+}
+/* A host with no matching socket can answer a keepalive with RST. */
+static void tcp_reset_reconnect(void)
+{
+    fixture_t f;
+    struct linger reset={1,0};
+    unsigned char response[2];
+    int extra;
+    init(&f,0);pump(&f,2);
+    extra=client(&f,0);pump(&f,2);
+    CHECK(f.raw.owned && f.raw.stats.rejected_peers==1);
+    close(extra);
+    CHECK(setsockopt(f.client,SOL_SOCKET,SO_LINGER,&reset,sizeof(reset))==0);
+    close(f.client);pump(&f,2);
+    CHECK(!f.raw.owned && f.raw.guard && f.raw.stats.releases==1);
+    CHECK(f.fake.flushes==1 && f.fake.total==0 && f.port.state==PORT_READY);
+    pump(&f,RAW_OWNER_GUARD_MS+1);
+    f.client=client(&f,0);
+    CHECK(send(f.client,"B",1,0)==1);
+    pump(&f,5);
+    CHECK(f.raw.owned && f.fake.total==1 && f.fake.written[0]=='B');
+    CHECK(read_all(f.client,response,sizeof(response))==1 && response[0]=='B');
+    finish(&f);
+}
 int main(void)
 {
+    tcp_reset_reconnect();
+    tcp_idle_owner();
     bytes_unchanged(0);bytes_unchanged(1);udp_limits_and_expiry();tcp_halfclose_and_fault();unowned_drain();independent_ports();failed_flush_fences_owner();tcp_backpressure();udp_packet_boundaries();
     printf("RAW checks=%u failures=%u sizeof_listener=%u\n",checks,failures,(unsigned)sizeof(raw_serial_listener_t));
     return failures?1:0;
