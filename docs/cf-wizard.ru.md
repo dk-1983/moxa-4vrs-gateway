@@ -1,4 +1,4 @@
-# Мастер CompactFlash — v2026.02.03 / Ubuntu 24.04
+# Мастер CompactFlash — v2026.02.04 / Ubuntu 24.04
 
 [Установка](installation.ru.md) · [Первичная активация](release-final-commissioning.ru.md) · [Ограничения](release-final.ru.md)
 
@@ -45,7 +45,7 @@ Flash: заранее сохраните нужные настройки и об
 
 ```sh
 sudo install -d -m 0755 /opt/4vrs-cf-install-update
-sudo unzip 4vrs-cf-wizard-v2026.02.03-universal-ubuntu24.zip -d /opt/4vrs-cf-install-update
+sudo unzip 4vrs-cf-wizard-v2026.02.04-universal-ubuntu24.zip -d /opt/4vrs-cf-install-update
 cd /opt/4vrs-cf-install-update
 sha256sum -c SHA256SUMS
 sudo python3 cf-wizard.py --list

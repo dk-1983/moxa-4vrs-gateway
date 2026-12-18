@@ -1,4 +1,4 @@
-# CompactFlash wizard — v2026.02.03 / Ubuntu 24.04
+# CompactFlash wizard — v2026.02.04 / Ubuntu 24.04
 
 [Installation](installation.md) · [Initial activation](release-final-commissioning.md) · [Limits](release-final.md)
 
@@ -46,7 +46,7 @@ directory, then verify the kit:
 
 ```sh
 sudo install -d -m 0755 /opt/4vrs-cf-install-update
-sudo unzip 4vrs-cf-wizard-v2026.02.03-universal-ubuntu24.zip -d /opt/4vrs-cf-install-update
+sudo unzip 4vrs-cf-wizard-v2026.02.04-universal-ubuntu24.zip -d /opt/4vrs-cf-install-update
 cd /opt/4vrs-cf-install-update
 sha256sum -c SHA256SUMS
 sudo python3 cf-wizard.py --list

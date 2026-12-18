@@ -15,11 +15,11 @@
 ```sh
 sudo apt-get update
 sudo apt-get install python3 util-linux fdisk e2fsprogs udev unzip curl
-mkdir 4vrs-v2026.02.03-download
-cd 4vrs-v2026.02.03-download
-curl -fLO https://github.com/dk-1983/moxa-4vrs-gateway/releases/download/v2026.02.03/4vrs-cf-wizard-v2026.02.03-universal-ubuntu24.zip
-curl -fLO https://github.com/dk-1983/moxa-4vrs-gateway/releases/download/v2026.02.03/SHA256SUMS
-grep '  4vrs-cf-wizard-v2026.02.03-universal-ubuntu24.zip$' SHA256SUMS > wizard.SHA256SUMS
+mkdir 4vrs-v2026.02.04-download
+cd 4vrs-v2026.02.04-download
+curl -fLO https://github.com/dk-1983/moxa-4vrs-gateway/releases/download/v2026.02.04/4vrs-cf-wizard-v2026.02.04-universal-ubuntu24.zip
+curl -fLO https://github.com/dk-1983/moxa-4vrs-gateway/releases/download/v2026.02.04/SHA256SUMS
+grep '  4vrs-cf-wizard-v2026.02.04-universal-ubuntu24.zip$' SHA256SUMS > wizard.SHA256SUMS
 test -s wizard.SHA256SUMS
 sha256sum -c wizard.SHA256SUMS
 ```
@@ -29,12 +29,12 @@ sha256sum -c wizard.SHA256SUMS
 1. На Ubuntu 24.04 x86-64 сверить SHA256 выдаваемого ZIP. Распаковать штатным unzip в новый root-owned каталог на PC (не на CF):
 
    ```sh
-   sudo install -d -m 0755 /opt/4vrs-v2026.02.03-final
-   sudo unzip 4vrs-cf-wizard-v2026.02.03-universal-ubuntu24.zip -d /opt/4vrs-v2026.02.03-final
-   cd /opt/4vrs-v2026.02.03-final
+   sudo install -d -m 0755 /opt/4vrs-v2026.02.04-final
+   sudo unzip 4vrs-cf-wizard-v2026.02.04-universal-ubuntu24.zip -d /opt/4vrs-v2026.02.04-final
+   cd /opt/4vrs-v2026.02.04-final
    sha256sum -c SHA256SUMS
    sudo python3 cf-wizard.py --list
-   sudo python3 cf-wizard.py --report /root/cf-v2026.02.03-new.json
+   sudo python3 cf-wizard.py --report /root/cf-v2026.02.04-new.json
    ```
 
    Выбрать и проверить физическую карту, режим полной очистки только для новой/разрешённой запасной CF и MAC целевой Moxa; подтвердить очистку в мастере. UUID после ext3 прочитать на PC напрямую и сверить с отчётом. Не переносить RNG со старой карты; старую рабочую CF сохранить отдельно. Исторический Bash UUID не применять как единственное подтверждение. Worker проверяет подготовленные файлы; итог — commissioned=false, первичная активация ожидается.

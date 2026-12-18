@@ -33,11 +33,11 @@
   },
   "README.md": {
     "bytes": 11988,
-    "sha256": "57228c2728346464b58d42a52ae3c6048d383e9da17f7146f9c01f1c460f136b"
+    "sha256": "c766e1e70fd6e5da5ef78db95166823a2e3808d1771cf3f47594b2ac93d12560"
   },
   "README.ru.md": {
     "bytes": 18040,
-    "sha256": "ed66de40dea397d8d28d47b3d1c2d9e11c565d0279db8471cb26e90b7d8f3101"
+    "sha256": "fbd93348a29041293708f9786d694dd4c25ed0f484714a1caffc8de24bbed0c5"
   },
   "SECURITY.md": {
     "bytes": 1234,
@@ -253,11 +253,11 @@
   },
   "docs/cf-wizard.md": {
     "bytes": 8780,
-    "sha256": "e2b821ee99c9d7c1f140325cb5301b7d0832bfe8add52f6e98e07f0f7685df89"
+    "sha256": "23c9ae418086378dfd5c72b8b6a2ce21dcc6ed15bb79acce1f5417e45cdf71e6"
   },
   "docs/cf-wizard.ru.md": {
     "bytes": 14311,
-    "sha256": "06bdf3ce43a26983be9382d50048b7ec45f842056d690860d0bfbf98717bd05c"
+    "sha256": "517d56c4bc2acf2dbfa829f55ce8f9496c58835a8dc74644d57a658c6814575e"
   },
   "docs/forensics/linux24-web-smoke-20260912.ru.md": {
     "bytes": 6410,
@@ -276,8 +276,8 @@
     "sha256": "e3ff8766d3300bb9fe27f5c8fc9d14f115372d84334fc51904edaf1da8a1b18c"
   },
   "docs/forensics/unified-ipc-moxa3-20260912.ru.md": {
-    "bytes": 3088,
-    "sha256": "9eccfe13df3f3f795d407820618cee52a3fe2e59e4e6d127e43ed56686a8652f"
+    "bytes": 3087,
+    "sha256": "007cc98443cd02e6c16417902d33125d435dbd43cdf0849f709c186c56f48462"
   },
   "docs/forensics/universal-installer-final-checks-20260912.md": {
     "bytes": 2550,
@@ -293,11 +293,11 @@
   },
   "docs/installation.md": {
     "bytes": 1292,
-    "sha256": "098e9a05bd8e2b442ea255fcc3f349838a14f51c702ac67be2a9972452703794"
+    "sha256": "481aabae14292a5ee70bd399d439331a64d030ba8be113f1dd1fb44dbc167210"
   },
   "docs/installation.ru.md": {
     "bytes": 2056,
-    "sha256": "5193bcde295eaf344a0cb42035aa9712231a84ded1fa9858edeab725d04cc26d"
+    "sha256": "66551d731f19140fe1300cb9a9c18a49e41752b93d0f1fcfa253e1aa19e05195"
   },
   "docs/missing-current-screens.md": {
     "bytes": 1254,
@@ -309,11 +309,11 @@
   },
   "docs/release-final-commissioning.md": {
     "bytes": 8767,
-    "sha256": "5fcbe824b97bd62d3bb8cd0f467ba7a3500bda17374bbd7a039439a00aa123a5"
+    "sha256": "ffdd3d4b0a5c88a0ee57d9f92a79d5d5e1e2031c97b79809570ccedfc7920c79"
   },
   "docs/release-final-commissioning.ru.md": {
     "bytes": 13885,
-    "sha256": "347ae507cdd3c83724d70f0c60b84d265255cbb7376112841af675a135e67384"
+    "sha256": "d543a56560851de629eb952aeaa552df9528bebb8afec8248a34d56b1fc8f3b9"
   },
   "docs/release-final-noop-hardware.md": {
     "bytes": 2728,
@@ -404,20 +404,20 @@
     "sha256": "cdc221ef8be703c661ed66fb9b27a6fd0bc285032b1a300ad3e82c589801645e"
   },
   "docs/releases/v2026.02.03-lcd.md": {
-    "bytes": 1324,
-    "sha256": "01aeedbe31ccf0b581b2539fcbf419c96b93a8f1fccc09bb1eeb2df8064f9756"
+    "bytes": 1305,
+    "sha256": "3cd1d944738f031a0f18680fb16c1a52021bb89337f2fcc932d8fab6cb0922fb"
   },
   "docs/releases/v2026.02.03-lcd.ru.md": {
-    "bytes": 1745,
-    "sha256": "88749c384eca2a0441cf99ea59ceb4f7a1ce568143076e25639d1d8e0ad3d3cd"
+    "bytes": 1726,
+    "sha256": "4532e9df4340917f0daa4c4a6f060cfa76359ab3cc4292e14ed12bdd3679381a"
   },
   "docs/releases/v2026.02.03-validation.md": {
-    "bytes": 1655,
-    "sha256": "56bac766f79a273ed20c2b742f87f56d6fcdd449493f3d8fac036c6f07d18003"
+    "bytes": 1637,
+    "sha256": "1c04a64e79103e66f112c946c8ed6d0a142c28bdd386f0d0a9dbe796b91b6ac5"
   },
   "docs/releases/v2026.02.03-validation.ru.md": {
-    "bytes": 2979,
-    "sha256": "6422eb7e12fc81f335d95347c4f39e3df7d186491d43deec18c9a67c8c758872"
+    "bytes": 2961,
+    "sha256": "e6bd752640ea6a8d4ba8bbb87c253daf461a8ba74b8061c41a0ee99d0e6f247f"
   },
   "docs/releases/v2026.02.03.md": {
     "bytes": 2322,
@@ -426,6 +426,14 @@
   "docs/releases/v2026.02.03.ru.md": {
     "bytes": 3749,
     "sha256": "fb0e807244449ee30108eae117996818a1689dfb65cf9eaa978574d0fdc05428"
+  },
+  "docs/releases/v2026.02.04.md": {
+    "bytes": 1186,
+    "sha256": "25b62400b43f006ecde00cd2162ad3cde161313b7e969c1c1834a80ab0e85006"
+  },
+  "docs/releases/v2026.02.04.ru.md": {
+    "bytes": 2206,
+    "sha256": "b34c85748b61fefacaf499fd8c8b649a8df984aca22233f359460db0306f0f9f"
   },
   "docs/rng-autonomous-v1-hardware.md": {
     "bytes": 3487,
@@ -469,11 +477,11 @@
   },
   "docs/user-guide.md": {
     "bytes": 31748,
-    "sha256": "9cd60adf72422f8e09062416e8651d2b4e21209bd361faa4c132881e01957805"
+    "sha256": "02f49c116856b59596fd0d2ee205bb5615520b6a35de6fbb094341983596853c"
   },
   "docs/user-guide.ru.md": {
     "bytes": 46444,
-    "sha256": "b4e28acb1e630c6b8946ffd5b4456c2f36ec659e63df927fde5e86e7fcc634f4"
+    "sha256": "a2f218c5e7af8f299d2424308c9247163111cf554cb6f57dc8d1fc2b6d79ab5f"
   },
   "docs/validation.md": {
     "bytes": 174,
@@ -693,7 +701,7 @@
   },
   "src/installer/install_package.h": {
     "bytes": 571,
-    "sha256": "fb091c9a00da40f35096716c8c9b88ea742f970fec9bf368f0eb01833e88abc6"
+    "sha256": "88625e17a11fec761f7c1cced1ead4d58f33d576679d15ccce0e3b1ab289d840"
   },
   "src/installer/install_process.c": {
     "bytes": 4553,
@@ -936,8 +944,8 @@
     "sha256": "859d5c32f147fdc33391625feb50cdfada8247b9718848ae60bb305d9300dda0"
   },
   "src/network/raw_serial_listener.c": {
-    "bytes": 8347,
-    "sha256": "41651341ebce300d75f7025ecf07e6dd2ce50d69df5ae4ff7fd7298fb941494e"
+    "bytes": 9094,
+    "sha256": "b5537ff329703c02c52260ebb817f46b2e2d2bb22896bfb1cc1791a3f8d61b9d"
   },
   "src/network/raw_serial_listener.h": {
     "bytes": 1439,
@@ -1009,7 +1017,7 @@
   },
   "src/version.h": {
     "bytes": 183,
-    "sha256": "1b512a7cce764bb607727555b16e361c313e1dad16db536484d5bcf2dab52585"
+    "sha256": "06f9f3b3f92133433972811bd2dabace22fbd56cdbdddd06013a2164427dca30"
   },
   "src/web/exec_fds.h": {
     "bytes": 772,
@@ -1085,7 +1093,7 @@
   },
   "src/web/ui/index.html": {
     "bytes": 948,
-    "sha256": "86716ee2e8d858a2afcec7576fa8f502794ee142cbc416ec649a56eb07043592"
+    "sha256": "e01733ebf0734ddde41414c08b70c14e337134a3b45c5b4cdd11ed9af264198e"
   },
   "src/web/ui/style.css": {
     "bytes": 6053,
@@ -1144,8 +1152,8 @@
     "sha256": "e45ef9a0b1637a0267c97fe793bdf406436699e2c2ddcea88a5754eced14b7ba"
   },
   "src/web/web_ipc_endpoint.h": {
-    "bytes": 556,
-    "sha256": "7845f2d130632ec2179845ffe792e7c05d48ad300d0f82a6c78f9b46108a0ff1"
+    "bytes": 541,
+    "sha256": "235c913bc891e996166d18891d7ec9589ba520b0fb845f870008f01e6ffb1788"
   },
   "src/web/web_protocol.c": {
     "bytes": 4736,
@@ -1488,8 +1496,8 @@
     "sha256": "ef64da26bdb7c29e82b94763be051d28930dbad2c8dd88650aa6bbe3ab1bab35"
   },
   "tests/network/test_raw_serial_listener.c": {
-    "bytes": 9847,
-    "sha256": "1adcb769dc85e9698734b0699f53d87ce1c23816501d4ae5ae4e2a0655c18043"
+    "bytes": 11677,
+    "sha256": "202e74edc046829a1bc751bb22c701105f91229a5bea3bc95bb3db11219b5d2a"
   },
   "tests/network/test_web_network_probe_provider.c": {
     "bytes": 1492,
@@ -1521,7 +1529,7 @@
   },
   "tests/test_universal_installer.py": {
     "bytes": 2458,
-    "sha256": "e353daf3a9a4fb874efe6580254192b4ee96c5c9890c2cb03a4833ade28fbfd9"
+    "sha256": "8945e3b9f8414b5414a1b366153e6fa1866eb64c26d600aaf25f5bd21d555688"
   },
   "tests/uart/test_uart_anomaly_control.c": {
     "bytes": 1882,
@@ -1664,8 +1672,8 @@
     "sha256": "cc56f53605ff713acabd8cfb377f7c8f7b12d14bd49decf62f8e975668035289"
   },
   "tests/web/test_gateway_ipc_restart.py": {
-    "bytes": 4794,
-    "sha256": "a62da4a125df122453421af305f9b05d18a2a816886cf508597091c30eaf905d"
+    "bytes": 4726,
+    "sha256": "0b4b3b494e00bdb3e7055144917c2ab0fe49cf7144efff9d4f7af206a749ee26"
   },
   "tests/web/test_inline_assets.py": {
     "bytes": 1606,
@@ -1849,7 +1857,7 @@
   },
   "tools/build-installer-package.py": {
     "bytes": 8233,
-    "sha256": "cc462eb35ab30d35af44a3aadeb56fa01eaf86a5e29e38c098e8dfeea485d208"
+    "sha256": "0a6d1660fa0877615d5ec55cd25a60101c062bcebfc94665b12e7941beddab24"
   },
   "tools/build-installer-qualification-fixture.py": {
     "bytes": 957,
@@ -1933,7 +1941,7 @@
   },
   "tools/build-universal-cf-kit.py": {
     "bytes": 3801,
-    "sha256": "14d7e0a90d6bf039449e4ecb5f38efc503a5e4904a92f14c748382275387bd8b"
+    "sha256": "5fb4f174152f432924094835ea355b28ee9e0b0307b729788b26ffcdcd16d990"
   },
   "tools/build-universal-installer.py": {
     "bytes": 4261,
@@ -1961,7 +1969,7 @@
   },
   "tools/cf-package.py": {
     "bytes": 9950,
-    "sha256": "e82511597132f3d0edf25fc653dc8230a433abc298ed6246670fe3db5fd1ac00"
+    "sha256": "6f3b8ea799feb0be4d4d868d7a9c894a61b3b2c2a3759706c9e1683ab9919627"
   },
   "tools/cf-wizard.py": {
     "bytes": 25693,

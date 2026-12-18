@@ -1,4 +1,4 @@
-# 4VRS Gateway v2026.02.03 — User guide
+# 4VRS Gateway v2026.02.04 — User guide
 
 [README](../README.md) · [LCD / Web](screens.md) · [Release scope](release-final.md)
 
@@ -55,7 +55,7 @@ Upgrading the Firmware, pages 3-4–3-5.
 
 ## Installation
 
-The full package and CF wizard are available in the [release](https://github.com/dk-1983/moxa-4vrs-gateway/releases/tag/v2026.02.03). Follow the [current commissioning procedure](release-final-commissioning.md), including explicit initial RNG activation. Earlier manual-install procedures do not apply to this release.
+The full package and CF wizard are available in the [release](https://github.com/dk-1983/moxa-4vrs-gateway/releases/tag/v2026.02.04). Follow the [current commissioning procedure](release-final-commissioning.md), including explicit initial RNG activation. Earlier manual-install procedures do not apply to this release.
 
 ## Menu tree
 
